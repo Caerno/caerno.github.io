@@ -334,8 +334,8 @@ profile.headline: Довожу сырые данные до проверенны
 artifacts.label: Код и данные
 artifact.calendar.label: Модуль:Calendar — рувики
 artifact.calendar.line: Модуль на Lua, работает на 1,4 млн страниц
-artifact.elections.label: Голоса на выборах арбитров, 2015–2024
-artifact.elections.line: Кластерный анализ 49 286 голосов на 40 выборах, открытый датасет на Kaggle
+artifact.elections.label: Голоса на выборах арбитров, 2015–2026
+artifact.elections.line: Кластерный анализ 48 586 голосов на 23 турах выборов и как группы голосующих меняются от тура к туру, открытый датасет на Kaggle
 artifact.talksnapshots.label: talk-snapshots
 artifact.pda.label: Python для анализа данных
 artifact.contec.label: 'Контэк: консалтинг и юридические услуги'

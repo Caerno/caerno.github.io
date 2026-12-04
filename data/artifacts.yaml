@@ -11,14 +11,14 @@ items:
       - kind: github
         url: https://github.com/Caerno/Calendar-Lua
   - id: elections
-    label: Arbitration election votes, 2015–2024
-    line: Clustering of 49,286 votes across 40 elections, public dataset on Kaggle
+    label: Arbitration election votes, 2015–2026
+    line: Clustering of 48,586 votes across 23 election rounds and how voter groups change between rounds, public dataset on Kaggle
     url: https://www.kaggle.com/datasets/caerno/ruwiki-elections
     links:
       - kind: dataset
         url: https://www.kaggle.com/datasets/caerno/ruwiki-elections
       - kind: notebook
-        url: https://www.kaggle.com/code/caerno/clustering-ruwiki-votes-simple-example
+        url: https://www.kaggle.com/code/caerno/clustering-ruwiki-votes-over-time
   - id: talksnapshots
     label: talk-snapshots
     line: Article lifecycle dashboard across seven wikis, running on Wikimedia Toolforge
