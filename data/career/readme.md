@@ -1,4 +1,4 @@
-# Your Thing · Кем быть
+# Your Thing / Кем быть
 
 An adaptive career test that runs entirely in the browser. Three questionnaires feed one joint Bayesian profile, and the 923 occupations of O*NET 30.0 are placed in the same space. The Russian version also asks about working conditions, education, documents and health, and ranks occupations by interest, conditions and the time it takes to get in.
 
