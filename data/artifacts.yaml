@@ -39,7 +39,7 @@ items:
         url: https://caerno.github.io/generative-font/
   - id: faceage
     label: Face age & gender on Android
-    line: I trained a model that determines gender, age, and race from a photo, and deployed it to a phone.
+    line: I trained a model that estimates gender, age, and demographic group from a photo, and deployed it to a phone.
     url: https://github.com/Caerno/Age-Gender_Estimation_TF-Android
     links:
       - kind: github

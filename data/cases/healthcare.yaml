@@ -1,13 +1,13 @@
 slug: healthcare
 domain: Startup
 period: 2025 — now
-org: Livi-Pro — conversational AI for clinics · Head of R&D / Lead AI Architect · architecture, engineering and production delivery
+org: Livi-Pro — conversational AI for clinics · Founding ML Engineer / CTO · architecture, engineering and production delivery
 title:
   - Health­care
 tagline: Built and launched a clinic-facing LLM assistant in five months, from initial requirements to production.
 points: |-
   Designed the assistant around clinic workflows. It retrieves information from the clinic's knowledge base (RAG), identifies the patient's request and collects appointment details. Patients can contact it through messaging apps, web chat or email; requests are forwarded to clinic administrators.
-  Built a pre-release evaluation pipeline with simulated patients and an LLM judge, covering 50+ scenarios and 8,800+ automated tests. Tracked the cost and latency of every dialogue against the service-level targets.
+  Built a pre-release evaluation pipeline with simulated patients and an LLM judge, covering 50+ scenarios and about 10,000 automated tests. Tracked the cost and latency of every dialogue against the service-level targets.
   Launched the system and oversaw its production operation. Around 92% of patient conversations were handled without human intervention. Developed the unit economics and financial model to support investor discussions.
 blocks:
   - label: What I saw

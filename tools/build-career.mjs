@@ -68,9 +68,9 @@ export async function buildCareer(outDir = join(ROOT, 'dist', 'career'), { prett
 <link rel="icon" href="${isRu ? '../' : ''}favicon.ico" sizes="32x32">
 <link rel="icon" href="${isRu ? '../' : ''}favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${isRu ? '../' : ''}apple-touch-icon.png">
-<meta name="description" content="${esc(T.lede)}">
+<meta name="description" content="${esc(T.lead)}">
 <meta property="og:title" content="${esc(T.title)}">
-<meta property="og:description" content="${esc(T.lede)}">
+<meta property="og:description" content="${esc(T.lead)}">
 <link rel="alternate" hreflang="${isRu ? 'en' : 'ru'}" href="${other}">
 ${canonical}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
